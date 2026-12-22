@@ -1,0 +1,8 @@
+{
+  "name": "NIG SELF",
+  "description": "Personal Telegram Self-Bot and smart assistant connected directly to your Telegram account",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

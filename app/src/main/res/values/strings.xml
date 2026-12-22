@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NIG SELF</string>
+    <string name="app_subtitle">Personal Telegram Assistant</string>
+    <string name="nav_dashboard">Control</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_utilities">Utilities</string>
+    <string name="nav_console">Console</string>
+    <string name="nav_help">Helper</string>
+</resources>
